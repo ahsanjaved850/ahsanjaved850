@@ -7,7 +7,7 @@
 
  - 💡 Building something amazing - coming soon baby 😉
  - 👯 If you are savvy at creativity, hit me up to change the world together
- - 🥅 2023 Goals: building and testing products
+ - 🥅 2025 Goals: building and testing products
  - 📫 You can reach me out at jahsan850@gmail.com
  - ⚡ Fun fact: Have strong entrepreneurial insights
 
