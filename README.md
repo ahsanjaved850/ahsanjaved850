@@ -78,7 +78,7 @@ Source: [Orca-AI](https://github.com/ahsanjaved850/Orca-AI)
 ## Focus
 
 - RAG, agent workflows and multi-agent systems
-- Agentic coding with Claude Code
+- Agentic coding
 
 ## Languages
 
